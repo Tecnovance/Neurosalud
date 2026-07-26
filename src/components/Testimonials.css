@@ -1,0 +1,76 @@
+.tst__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.tst__card {
+  background: #fff;
+  border: 1px solid var(--c-line);
+  border-radius: var(--radius);
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tst__stars {
+  display: flex;
+  gap: 3px;
+  color: #f2b500;
+}
+
+.tst__stars svg {
+  fill: #f2b500;
+}
+
+.tst__text {
+  color: var(--c-ink);
+  font-size: 0.95rem;
+  flex: 1;
+}
+
+.tst__meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid var(--c-line);
+  padding-top: 16px;
+}
+
+.tst__avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--c-blue);
+  color: #fff;
+  font-family: var(--font-head);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.tst__meta strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 0.94rem;
+  color: var(--c-navy);
+}
+
+.tst__meta small {
+  color: var(--c-muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 900px) {
+  .tst__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .tst__grid {
+    grid-template-columns: 1fr;
+  }
+}

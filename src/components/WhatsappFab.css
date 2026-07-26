@@ -1,0 +1,19 @@
+.wa-fab {
+  position: fixed;
+  right: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: var(--z-fab);
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #25d366;
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(37, 211, 102, 0.4);
+  transition: background 0.2s ease;
+}
+
+.wa-fab:hover {
+  background: #1eb955;
+}
